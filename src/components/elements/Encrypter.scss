@@ -1,0 +1,59 @@
+.Encrypter{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: center;
+    width: 50%;
+    gap: 1vw;
+
+
+    textarea {
+        margin-bottom: 20px;
+        width: 25%;
+        min-height: 20vh;
+        resize: none;
+    }
+
+    width: 100%;
+}
+
+@media screen and (max-height: 900px) {
+    .Encrypter{
+        textarea {
+            min-height: 25vh;
+        }
+    }
+    
+}
+
+@media screen and (max-width: 1280px) {
+    .Encrypter{
+        width: 90%;
+        gap: 3vw;
+
+        textarea {
+            width: 60%;
+        }
+    }
+    
+}
+
+@media screen and (max-width: 768px) {
+    .Encrypter{
+        flex-direction: column;
+        width: 100%;
+
+        textarea {
+            width: 80%;
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .Encrypter{
+        textarea {
+            width: 90%;
+        }
+    }
+}

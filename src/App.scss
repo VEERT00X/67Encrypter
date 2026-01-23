@@ -1,0 +1,31 @@
+.App{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    h1{
+        margin: 5vh 0;
+        scroll-margin-top: 5rem;
+        text-align: center;
+        font-size: 3.75rem;
+        line-height: 1;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+    }
+
+    @media screen and (max-width: 1280px) {
+        h1{
+            font-size: 3rem;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        h1{
+            font-size: 2.5rem;
+        }
+        
+    }
+
+}
